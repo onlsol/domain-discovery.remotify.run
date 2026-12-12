@@ -1,6 +1,6 @@
 {
   "name": "domain-discovery-mcp",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "MCP connector for domain-discovery.remotify.run: check whether domain names are free to register, from any MCP client.",
   "mcpName": "io.github.onlsol/domain-discovery-remotify-mcp",
   "type": "module",
@@ -10,7 +10,7 @@
   "scripts": { "test": "node --test" },
   "files": ["server.js", "README.md", "LICENSE", "NOTICE"],
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.24.0"
+    "@modelcontextprotocol/sdk": "^1.32.2"
   },
   "keywords": ["mcp", "remotify", "domain", "domain-availability", "rdap", "dns"],
   "author": {
